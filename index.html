@@ -2439,7 +2439,7 @@ a:hover{color:#F2703A}
     <li><a href="#paraquem" style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Para Quem</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:16px">
-    <a href="#contato" data-desktop-only="" style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#0A1620;background:#E85D25;padding:10px 24px;transition:background .2s" style-hover="background:#F2703A;color:#0A1620">Falar com a Equipe</a>
+    <a href="#contato" data-desktop-only="" style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#0A1620;background:#E85D25;padding:10px 24px;transition:background .2s" style-hover="background:#F2703A;color:#0A1620">Agendar demonstração</a>
     <button data-mobile-only="" type="button" aria-label="Menu" sc-camel-on-click="{{ toggleMenu }}" style="flex-direction:column;justify-content:center;gap:5px;background:none;border:none;padding:6px;width:36px;height:36px">
       <span style="display:block;width:22px;height:2px;background:#FAFAF8"></span>
       <span style="display:block;width:22px;height:2px;background:#FAFAF8"></span>
@@ -2453,7 +2453,7 @@ a:hover{color:#F2703A}
     <a href="#quemsomos" sc-camel-on-click="{{ closeMenu }}" style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:700;text-transform:uppercase;color:#FAFAF8;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.07);letter-spacing:-1px">Quem Somos</a>
     <a href="#plataforma" sc-camel-on-click="{{ closeMenu }}" style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:700;text-transform:uppercase;color:#FAFAF8;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.07);letter-spacing:-1px">Plataforma</a>
     <a href="#paraquem" sc-camel-on-click="{{ closeMenu }}" style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:700;text-transform:uppercase;color:#FAFAF8;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.07);letter-spacing:-1px">Para Quem</a>
-    <a href="#contato" sc-camel-on-click="{{ closeMenu }}" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#0A1620;background:#E85D25;padding:18px 32px;text-align:center;margin-top:32px">Falar com a Equipe</a>
+    <a href="#contato" sc-camel-on-click="{{ closeMenu }}" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#0A1620;background:#E85D25;padding:18px 32px;text-align:center;margin-top:32px">Agendar demonstração</a>
   </div>
 </sc-if>
 
@@ -2854,12 +2854,43 @@ a:hover{color:#F2703A}
     <div style="font-family:'JetBrains Mono',monospace;font-size:clamp(8px,1.2vw,10px);letter-spacing:4px;color:#0D1B2A;text-transform:uppercase;margin-bottom:16px">Pronto para estruturar sua operação?</div>
     <div style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(30px,5vw,68px);font-weight:900;text-transform:uppercase;color:#0A1620;letter-spacing:-2px;line-height:.95">Vamos Construir Juntos.</div>
     <p style="font-size:16px;color:#0D1B2A;margin-top:16px;line-height:1.6;max-width:440px">A plataforma já está em operação. Se você reconheceu os problemas que descrevemos, fale com a gente e descubra como a Operantis pode transformar a sua operação.</p>
+    <a href="mailto:contato@operantis.com.br" style="display:inline-block;margin-top:20px;font-size:15px;font-weight:600;color:#0A1620;text-decoration:underline" style-hover="color:#0A1620">contato@operantis.com.br</a>
   </div>
-  <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;position:relative;z-index:1;justify-self:start">
-    <a href="mailto:contato@operantis.com.br" style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#FAFAF8;background:#0A1620;padding:16px 36px;border:1px solid #0A1620;transition:all .25s cubic-bezier(.16,1,.3,1);white-space:nowrap" style-hover="background:#0D1B2A;color:#FAFAF8;transform:translateY(-2px)">Falar com a Equipe</a>
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:#0D1B2A;text-transform:uppercase">contato@operantis.com.br</div>
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:#0D1B2A;text-transform:uppercase">operantis.com.br</div>
-  </div>
+  <form id="formDemo" sc-camel-on-submit="{{ enviarDemo }}" style="position:relative;z-index:1;width:100%;max-width:560px;justify-self:end;background:#0A1620;padding:clamp(22px,3vw,36px)">
+    <h2 style="font-size:20px;font-weight:600;line-height:1.35;color:#FAFAF8;margin-bottom:22px">Veja em 30 minutos o módulo que resolve o seu problema de hoje</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px">
+      <div>
+        <label for="demo-nome" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FAFAF8;display:block;margin-bottom:6px">Nome</label>
+        <input id="demo-nome" name="nome" type="text" required="required" maxlength="120" autocomplete="name" style="width:100%;height:48px;font-family:inherit;font-size:16px;color:#FAFAF8;background:#14181C;border:1px solid #7A92A8;border-radius:0;padding:0 14px">
+      </div>
+      <div>
+        <label for="demo-empresa" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FAFAF8;display:block;margin-bottom:6px">Empresa</label>
+        <input id="demo-empresa" name="empresa" type="text" required="required" maxlength="120" autocomplete="organization" style="width:100%;height:48px;font-family:inherit;font-size:16px;color:#FAFAF8;background:#14181C;border:1px solid #7A92A8;border-radius:0;padding:0 14px">
+      </div>
+      <div>
+        <label for="demo-cidade" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FAFAF8;display:block;margin-bottom:6px">Cidade</label>
+        <input id="demo-cidade" name="cidade" type="text" required="required" maxlength="120" autocomplete="address-level2" style="width:100%;height:48px;font-family:inherit;font-size:16px;color:#FAFAF8;background:#14181C;border:1px solid #7A92A8;border-radius:0;padding:0 14px">
+      </div>
+      <div>
+        <label for="demo-cargo" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FAFAF8;display:block;margin-bottom:6px">Cargo</label>
+        <input id="demo-cargo" name="cargo" type="text" required="required" maxlength="120" autocomplete="organization-title" style="width:100%;height:48px;font-family:inherit;font-size:16px;color:#FAFAF8;background:#14181C;border:1px solid #7A92A8;border-radius:0;padding:0 14px">
+      </div>
+    </div>
+    <div style="margin-top:16px">
+      <label for="demo-assunto" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FAFAF8;display:block;margin-bottom:6px">O que você quer resolver primeiro?</label>
+      <select id="demo-assunto" name="assunto" required="required" style="width:100%;height:48px;font-family:inherit;font-size:16px;color:#FAFAF8;background:#14181C;border:1px solid #7A92A8;border-radius:0;padding:0 14px">
+        <option value="Reservas e tabela para imobiliárias">Reservas e tabela para imobiliárias</option>
+        <option value="Visitas e ranking de vendas">Visitas e ranking de vendas</option>
+        <option value="Chamados de pós-obra">Chamados de pós-obra</option>
+        <option value="Informação para o cliente">Informação para o cliente</option>
+        <option value="Diário e andamento da obra">Diário e andamento da obra</option>
+      </select>
+    </div>
+    <button type="submit" value="whatsapp" style="font-family:'JetBrains Mono',monospace;width:100%;min-height:52px;margin-top:22px;font-size:12px;font-weight:600;letter-spacing:1px;color:#0A1620;background:#E85D25;border:none;padding:14px 18px;cursor:pointer" style-hover="background:#F2703A">Agendar demonstração pelo WhatsApp</button>
+    <button type="submit" value="email" style="font-family:'JetBrains Mono',monospace;width:100%;min-height:48px;margin-top:10px;font-size:12px;letter-spacing:1px;color:#FAFAF8;background:transparent;border:1px solid #7A92A8;padding:12px 18px;cursor:pointer" style-hover="border-color:#FAFAF8">Prefiro enviar por e-mail</button>
+    <p role="status" style="font-size:14px;line-height:1.6;color:#FAFAF8;margin-top:14px">{{ avisoDemo }}</p>
+    <p style="font-size:13px;line-height:1.6;color:#9FB0BE;margin-top:6px">Usamos seus dados só para responder a este pedido. Leia a <a href="politica-de-privacidade.html" style="color:#FAFAF8;text-decoration:underline" style-hover="color:#FAFAF8">política de privacidade</a>.</p>
+  </form>
 </section>
 
 <footer style="position:relative;z-index:1;padding:clamp(40px,6vw,64px) clamp(16px,5vw,64px) 40px;background:#0A1620;border-top:1px solid rgba(232,93,37,.18)">
@@ -2875,6 +2906,7 @@ a:hover{color:#F2703A}
         <li><a href="#plataforma" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Gerente de Vendas</a></li>
         <li><a href="#plataforma" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">CX &amp; Pós-Venda</a></li>
         <li><a href="#plataforma" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Portal do Cliente</a></li>
+        <li><a href="#plataforma" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Engenharia</a></li>
       </ul>
     </div>
     <div>
@@ -2882,6 +2914,7 @@ a:hover{color:#F2703A}
       <ul style="list-style:none;display:flex;flex-direction:column;gap:10px">
         <li><a href="#quemsomos" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Quem Somos</a></li>
         <li><a href="#paraquem" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Para Quem</a></li>
+        <li><a href="politica-de-privacidade.html" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Política de privacidade</a></li>
       </ul>
     </div>
     <div>
@@ -2889,8 +2922,7 @@ a:hover{color:#F2703A}
       <ul style="list-style:none;display:flex;flex-direction:column;gap:10px">
         <li><a href="mailto:contato@operantis.com.br" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">contato@operantis.com.br</a></li>
         <li><a href="#inicio" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">operantis.com.br</a></li>
-        <li><a href="#inicio" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">LinkedIn</a></li>
-        <li><a href="#inicio" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Instagram</a></li>
+        <li><a href="https://www.instagram.com/operantisbr/" target="_blank" rel="noopener noreferrer" style="font-size:13px;color:#7A92A8;transition:color .2s" style-hover="color:#FAFAF8">Instagram</a></li>
       </ul>
     </div>
   </div>
@@ -2900,12 +2932,14 @@ a:hover{color:#F2703A}
   </div>
 </footer>
 
+<a id="opWhatsapp" href="https://wa.me/5547988041975?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20Operantis." target="_blank" rel="noopener noreferrer" style="position:fixed;right:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:90;display:flex;align-items:center;min-height:48px;padding:0 20px;font-size:15px;font-weight:600;color:#FAFAF8;background:#14181C;border:2px solid #E85D25" style-hover="background:#0A1620;color:#FAFAF8">Falar no WhatsApp</a>
+
 </div>
 
 </x-dc>
 <script type="text/x-dc" data-dc-script="">
 class Component extends DCLogic {
-  state = { menuOpen: false };
+  state = { menuOpen: false, avisoDemo: '' };
 
   componentDidMount() {
     this._cleanup = [];
@@ -2929,6 +2963,17 @@ class Component extends DCLogic {
     if (nav) on(window, 'scroll', () => {
       nav.style.borderBottomColor = window.scrollY > 60 ? 'rgba(232,93,37,.3)' : 'rgba(232,93,37,.12)';
     }, { passive: true });
+
+    // o botão fixo sai da tela enquanto o formulário está visível, para não cobrir os campos
+    const wa = document.getElementById('opWhatsapp');
+    const form = document.getElementById('formDemo');
+    if (wa && form && 'IntersectionObserver' in window) {
+      const obsForm = new IntersectionObserver(entries => {
+        wa.style.visibility = entries[entries.length - 1].isIntersecting ? 'hidden' : 'visible';
+      });
+      obsForm.observe(form);
+      this._cleanup.push(() => obsForm.disconnect());
+    }
 
     // custom cursor — pointer devices only
     const fine = window.matchMedia && window.matchMedia('(pointer:fine)').matches;
@@ -2961,9 +3006,36 @@ class Component extends DCLogic {
     document.body.style.overflow = open ? 'hidden' : '';
   }
 
+  // O site não tem servidor: o pedido segue pelo WhatsApp ou pelo e-mail de quem preenche.
+  enviarDemo(e) {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const v = k => String(d.get(k) || '').trim();
+    const texto = [
+      'Olá! Quero agendar uma demonstração da Operantis.',
+      '',
+      'Nome: ' + v('nome'),
+      'Empresa: ' + v('empresa'),
+      'Cidade: ' + v('cidade'),
+      'Cargo: ' + v('cargo'),
+      'O que quero resolver primeiro: ' + v('assunto')
+    ].join('\n');
+    const botao = (e.nativeEvent || e).submitter;
+    if (botao && botao.value === 'email') {
+      window.location.href = 'mailto:contato@operantis.com.br?subject=' +
+        encodeURIComponent('Demonstração: ' + v('empresa')) + '&body=' + encodeURIComponent(texto.replace(/\n/g, '\r\n'));
+      this.setState({ avisoDemo: 'Seu pedido está pronto no e-mail. Envie a mensagem para combinarmos o horário.' });
+    } else {
+      window.open('https://wa.me/5547988041975?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+      this.setState({ avisoDemo: 'Seu pedido está pronto no WhatsApp. Envie a mensagem para combinarmos o horário.' });
+    }
+  }
+
   renderVals() {
     return {
       menuOpen: this.state.menuOpen,
+      avisoDemo: this.state.avisoDemo,
+      enviarDemo: e => this.enviarDemo(e),
       toggleMenu: () => this.setMenu(!this.state.menuOpen),
       closeMenu: () => this.setMenu(false)
     };
