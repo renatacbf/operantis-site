@@ -22,187 +22,7 @@
 <link rel="apple-touch-icon" href="img/icone-180.png">
 <link rel="preload" href="fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Operantis","url":"https://operantis.com.br/","logo":"https://operantis.com.br/img/icone-180.png","email":"contato@operantis.com.br","telephone":"+55 47 98804-1975","sameAs":["https://www.instagram.com/operantisbr/"]}</script>
-<style>
-@font-face{font-family:'IBM Plex Sans';font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Sans';font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Sans';font-weight:700;font-display:swap;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
-*{margin:0;padding:0;box-sizing:border-box;min-width:0}
-:root{--grafite:#14181C;--fundo:#0A1620;--laranja:#E85D25;--claro:#FAFAF8;--azul:#7A92A8;--nevoa:#9FB0BE;--linha:rgba(159,176,190,.22);--mono:'IBM Plex Mono',monospace;--corte:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
-html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--fundo)}
-body{position:relative;color:var(--claro);font:400 17px/1.6 'IBM Plex Sans',Arial,sans-serif;overflow-x:clip;background:linear-gradient(rgba(232,93,37,.055) 1px,transparent 1px) 0 0/60px 60px,linear-gradient(90deg,rgba(232,93,37,.055) 1px,transparent 1px) 0 0/60px 60px,var(--fundo)}
-a{color:inherit}
-ul,ol{list-style:none}
-:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
-.c{width:100%;max-width:1280px;margin:0 auto;padding-inline:clamp(18px,4vw,48px)}
-.faixa{padding-block:clamp(64px,8vw,120px)}
-.placa{background:rgba(20,24,28,.86);border-block:1px solid var(--linha)}
-h1,h2{font-weight:700;text-transform:uppercase;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(36px,4.6vw,66px);line-height:1.05}
-h2{font-size:clamp(30px,4.2vw,56px);line-height:1.06;max-width:20ch}
-h3{font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
-.j{white-space:nowrap}
-.intro{margin-top:18px;max-width:62ch;font-size:18px;color:#D5DDE3}
-.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 17px/1.2 'IBM Plex Sans',Arial,sans-serif;text-align:center;text-decoration:none;color:var(--grafite);background:var(--laranja);border:0;cursor:pointer;clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,13px 100%,0 calc(100% - 13px));transition:background .2s}
-.bt:hover{background:#F2703A}
-.bt:focus-visible{outline-color:var(--claro);outline-offset:-5px}
-.bt.v{background:rgba(159,176,190,.2);color:var(--claro)}
-.bt.v:hover{background:rgba(159,176,190,.34)}
-/* topo */
-header{position:sticky;top:0;z-index:20;background:var(--fundo);border-bottom:1px solid rgba(232,93,37,.35)}
-header .c>*{flex:none}
-header .c{display:flex;align-items:center;gap:28px;min-height:72px}
-header img{display:block;height:30px;width:auto}
-header nav{display:flex;gap:30px;margin-left:auto}
-header nav a{text-decoration:none;font:500 15px var(--mono);padding:10px 0;color:#D5DDE3}
-header nav a:hover{color:var(--claro);box-shadow:0 2px var(--laranja)}
-header .bt{min-height:44px;padding:0 20px;font-size:16px}
-#abrir{display:none}
-/* primeira tela */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--linha)}
-.hero::before{content:'';position:absolute;inset:0 0 0 54%;background:var(--grafite);clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
-.hero .c{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center;min-height:min(780px,calc(100vh - 72px))}
-.hero .txt{padding-block:clamp(40px,5vw,72px)}
-.hero .apoio{font:500 15px/1.5 var(--mono);color:var(--laranja);margin-bottom:22px}
-.hero .sub{font-size:clamp(18px,1.5vw,20px);line-height:1.55;margin-top:26px;max-width:46ch;color:#D5DDE3}
-.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.fatos{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:34px;font:500 14px/1.5 var(--mono);color:var(--nevoa)}
-.fatos li::before,.mods li::before{content:'';display:inline-block;width:7px;height:7px;background:var(--laranja);transform:rotate(45deg);margin-right:11px;vertical-align:.12em}
-/* torre em linhas: venda na base, pós-obra no meio, obra no topo */
-.torre{display:block;width:100%;height:auto;max-height:calc(100vh - 90px)}
-.torre path,.torre circle{fill:none;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.torre .chao{stroke:rgba(159,176,190,.2);stroke-width:1}
-.torre .v1{fill:rgba(250,250,248,.17);stroke:#FAFAF8;stroke-width:1.5}
-.torre .v2{fill:rgba(250,250,248,.08);stroke:#FAFAF8;stroke-width:1.5}
-.torre .p1{fill:rgba(122,146,168,.24);stroke:#9FB0BE;stroke-width:1.3}
-.torre .p2{fill:rgba(122,146,168,.1);stroke:#9FB0BE;stroke-width:1.3}
-.torre .fio{stroke:rgba(159,176,190,.5);stroke-width:1}
-.torre .fib{stroke:rgba(250,250,248,.55);stroke-width:1}
-.torre .ob{stroke:#E85D25;stroke-width:1.7}
-.torre .obf{stroke:rgba(232,93,37,.45);stroke-width:1.1}
-.torre .jan{fill:#FAFAF8;stroke:none;animation:pisca 7s infinite}
-.torre .guia{stroke:#7A92A8;stroke-width:1.2}
-.torre .no{fill:#E85D25;stroke:none}
-.torre .onda{stroke:#E85D25;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:onda 3s ease-out infinite}
-.torre .plano{fill:rgba(232,93,37,.3);stroke:#E85D25;stroke-width:2;animation:varre 8s ease-in-out infinite alternate}
-.torre .t{font:700 27px 'IBM Plex Sans',Arial,sans-serif;fill:#FAFAF8}
-.torre .m{font:500 18px var(--mono);fill:#9FB0BE}
-@keyframes varre{to{transform:translateY(-338px)}}
-@keyframes onda{from{transform:scale(1);opacity:1}to{transform:scale(3.4);opacity:0}}
-@keyframes pisca{0%,70%,100%{opacity:.9}80%,90%{opacity:.15}}
-/* hoje x com a operantis */
-table{width:100%;border-collapse:separate;border-spacing:0 6px;margin-top:38px}
-th{font:500 15px var(--mono);text-align:left;padding:0 24px 8px;color:var(--nevoa)}
-th+th{color:var(--laranja)}
-th+th,td+td{width:54%}
-td{vertical-align:middle;padding:20px 24px;font-size:18px;line-height:1.45;background:rgba(20,24,28,.9);color:var(--nevoa)}
-td+td{font-weight:600;color:var(--claro);background:#1E252B;box-shadow:inset 3px 0 var(--laranja)}
-td a{display:block;width:fit-content;font:500 14px var(--mono);margin-top:6px;color:var(--nevoa);text-underline-offset:4px}
-td a:hover{color:var(--claro)}
-/* módulos */
-.mods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:48px;counter-reset:m}
-.mods article{grid-column:span 2;background:#1E252B;padding:30px 28px 32px;clip-path:var(--corte);transition:background .25s;counter-increment:m}
-.mods article:nth-child(n+4){grid-column:span 3}
-.mods article:hover,.mods article:target{background:#28323A}
-.mods article>div::before{content:'0' counter(m);display:block;font:500 15px var(--mono);color:var(--laranja);margin-bottom:26px}
-.mods h3{font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:-.02em;line-height:1.08}
-.mods article p{font:500 14px/1.5 var(--mono);color:var(--nevoa);margin-top:8px}
-.mods ul{display:grid;gap:10px;margin-top:24px;padding-top:22px;border-top:1px solid var(--linha)}
-.mods article:nth-child(n+4) ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
-.mods li{position:relative;padding-left:20px;font-size:16px;line-height:1.45;color:#E4E9ED}
-.mods li::before{position:absolute;left:1px;top:.5em;margin:0}
-/* implantação */
-.fases{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:56px}
-.fases::before,.fases::after{content:'';position:absolute;top:10px;left:0;height:2px;width:100%;background:var(--linha)}
-.fases::after{width:18%;background:linear-gradient(90deg,transparent,var(--laranja));animation:corre 6s linear infinite}
-@keyframes corre{from{left:0}to{left:82%}}
-.fases li{position:relative;padding-top:46px}
-.fases li::before{content:'';position:absolute;z-index:1;left:3px;top:3px;width:15px;height:15px;background:var(--laranja);transform:rotate(45deg);box-shadow:0 0 0 6px var(--fundo)}
-.fases b{font:500 15px var(--mono);color:var(--laranja);display:block;margin-bottom:8px}
-.fases h3{text-transform:uppercase;font-size:24px}
-.fases p{margin-top:8px;color:#D5DDE3}
-.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
-.tres div{background:#1E252B;padding:28px;clip-path:var(--corte)}
-.tres h3{text-transform:uppercase;font-size:24px}
-.tres p{margin-top:10px;color:#D5DDE3}
-/* quem somos + perguntas */
-.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(40px,6vw,96px)}
-.dois p+p{margin-top:16px}
-.dois h2{margin-bottom:26px;font-size:clamp(28px,3.4vw,46px)}
-.tag{font-weight:700;font-size:22px;line-height:1.3;margin-top:28px!important;color:var(--laranja)}
-details{border-bottom:1px solid var(--linha)}
-summary{cursor:pointer;font-weight:600;font-size:18px;padding:18px 36px 18px 0;list-style:none;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:'+';position:absolute;right:4px;top:12px;font:500 26px/1.4 var(--mono);color:var(--laranja)}
-details[open] summary::after{content:'\2212'}
-details p{padding-bottom:20px;color:#D5DDE3}
-/* contato */
-#contato{color:var(--grafite);background:linear-gradient(rgba(20,24,28,.09) 1px,transparent 1px) 0 0/60px 60px,linear-gradient(90deg,rgba(20,24,28,.09) 1px,transparent 1px) 0 0/60px 60px,var(--laranja)}
-#contato .dois{align-items:start}
-#contato .intro{font-size:19px;color:inherit}
-.vias{margin-top:28px;font-size:18px;font-weight:600}
-.vias li+li{margin-top:8px}
-form{background:var(--fundo);color:var(--claro);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;clip-path:var(--corte)}
-form h3,form .t2{grid-column:1/-1}
-label{display:block;font:500 14px/1.5 var(--mono);margin-bottom:6px}
-input,select{width:100%;height:50px;font:400 17px 'IBM Plex Sans',Arial,sans-serif;color:var(--claro);background:var(--grafite);border:1px solid var(--azul);border-radius:0;padding:0 14px}
-form .acoes{margin:0;grid-column:1/-1}
-form .acoes .bt{flex:1 1 auto;padding:0 18px}
-form p{font-size:15px;color:#D5DDE3}
-#aviso:empty{display:none}
-#aviso{background:var(--grafite);padding:14px 16px;color:var(--claro);font-size:16px}
-footer{padding-block:56px 96px;font-size:16px;background:var(--fundo)}
-footer .c{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:36px}
-footer img{height:30px;width:auto;display:block;margin-bottom:16px}
-footer h2{font:500 15px var(--mono);text-transform:none;letter-spacing:0;color:var(--laranja);margin-bottom:10px}
-footer li a{display:inline-block;padding:5px 0;text-decoration:none;color:#D5DDE3}
-footer li a:hover{color:var(--claro);text-decoration:underline}
-footer .fim{grid-column:1/-1;color:var(--nevoa);font-size:15px}
-#zap{position:fixed;right:20px;bottom:20px;z-index:15;background:var(--claro);min-height:48px;padding:0 22px;font-size:16px}
-#zap:hover{background:#fff}
-#zap.some{visibility:hidden}
-@media(max-width:1100px){
-.mods article,.mods article:nth-child(n+4){grid-column:span 3}
-.mods article:nth-child(5){grid-column:1/-1}
-.mods article:nth-child(4) ul{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:960px){
-header .c{gap:12px;min-height:64px}
-header img{height:25px}
-header .bt{margin-left:auto;padding:0 18px}
-#abrir{display:block;width:44px;height:44px;background:none;border:0;color:var(--claro);cursor:pointer;order:3}
-#abrir svg{display:block;margin:auto}
-header nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--fundo);border-bottom:1px solid var(--laranja);flex-direction:column;gap:0;padding:4px clamp(18px,4vw,48px) 20px}
-header nav.aberto{display:flex}
-header nav a{font-size:19px;padding:15px 0;border-top:1px solid var(--linha)}
-.hero::before{inset:auto 0 0 0;height:520px;clip-path:polygon(0 14%,100% 0,100% 100%,0 100%)}
-.hero .c{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}
-.hero .txt{padding-bottom:12px}
-.torre{max-width:540px;margin:0 auto}
-.fases{grid-template-columns:repeat(2,minmax(0,1fr))}
-.fases::before,.fases::after{display:none}
-.dois,.tres{grid-template-columns:minmax(0,1fr)}
-footer .c{grid-template-columns:repeat(2,minmax(0,1fr))}
-footer .c>div:first-child,footer .c>div:nth-child(4){grid-column:1/-1}
-}
-@media(max-width:600px){
-.longo{display:none}
-.torre .t{font-size:32px}.torre .m{font:400 25px 'IBM Plex Sans',Arial,sans-serif}
-body{font-size:16px;background-size:40px 40px,40px 40px,auto}
-.hero .acoes .bt{flex:1 1 100%}
-.mods article,.mods article:nth-child(n){grid-column:1/-1;padding:24px 22px 26px}
-.mods article>div::before{margin-bottom:14px}
-.mods ul,.mods article:nth-child(n+4) ul{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:18px;padding-top:18px}
-.fases{grid-template-columns:minmax(0,1fr);gap:26px;border-left:2px solid var(--linha);margin-left:10px}
-.fases li{padding:0 0 0 30px}
-.fases li::before{left:-9px;top:4px}
-td{font-size:16px;padding:16px 14px}
-th{padding-inline:14px}
-form{grid-template-columns:minmax(0,1fr)}
-#zap{right:12px;bottom:12px;padding:0 18px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.torre .plano{transform:translateY(-130px)}}
-</style>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <header>
@@ -245,7 +65,7 @@ form{grid-template-columns:minmax(0,1fr)}
   <div class="c">
     <h2>Cinco módulos, um negócio inteiro.</h2>
     <p class="intro">Você ativa o que precisa agora e expande depois. Aprovações, documentos, chamados e alterações ficam registrados, com histórico para a empresa e para o cliente.</p>
-    <div class="mods"><article id="canal-comercial"><div><h3>Canal Comercial</h3><p>Para corretores e imobiliárias parceiras</p></div><ul><li>Estoque de unidades em tempo real por empreendimento</li><li>Reserva online com fluxo de aprovação</li><li>Tabela de valores e condições sempre atualizada</li><li>Memorial descritivo, plantas e book de vendas</li><li>Canal direto com a equipe comercial</li><li>Evolução de obra e comunicados oficiais</li></ul></article><article id="gerente-de-vendas"><div><h3>Gerente de Vendas</h3><p>Para gestores comerciais e diretoria</p></div><ul><li>Funil de vendas completo</li><li>Cronograma de visitas às imobiliárias, com histórico</li><li>Alerta de imobiliária com visita única</li><li>Parcerias há mais de 30 dias sem contato</li><li>Ranking de vendas por imobiliária e corretor</li><li>Apresentações atualizadas para uso em campo</li></ul></article><article id="cx-pos-venda"><div><h3>CX &amp; Pós-Venda</h3><p>Para a equipe interna de atendimento</p></div><ul><li>Histórico de comunicação por cliente e unidade</li><li>Chamados pós-obra com SLA, triagem e rastreabilidade</li><li>Modificação de planta: viabilidade, orçamento e aprovação</li><li>Agenda de visitas técnicas e vistoria de entrega</li><li>Atualização de obra publicada com fotos</li></ul></article><article id="portal-do-cliente"><div><h3>Portal do Cliente</h3><p>Para o proprietário final</p></div><ul><li>Todos os imóveis comprados em um só lugar</li><li>Planta, contrato assinado e manual do proprietário</li><li>Garantias vigentes, com prazo e escopo</li><li>Chamados com status e histórico</li><li>Segunda via de boleto</li><li>Evolução de obra com fotos e percentual</li></ul></article><article id="engenharia"><div><h3>Engenharia</h3><p>Para engenharia, obra e planejamento</p></div><ul><li>Diário de obra com atividades, equipe e condições de campo</li><li>Andamento por etapa construtiva</li><li>Cronograma previsto e realizado, com alerta de desvio</li><li>Débitos técnicos acompanhados até a resolução</li><li>Galeria de fotos por período</li><li>Resumo do andamento publicado no Portal do Cliente</li></ul></article></div>
+    <div class="mods"><article id="canal-comercial"><div><h3>Canal Comercial</h3><p>Para corretores e imobiliárias parceiras</p></div><ul><li>Estoque de unidades em tempo real por empreendimento</li><li>Reserva online com fluxo de aprovação</li><li>Tabela de valores e condições sempre atualizada</li><li>Memorial descritivo, plantas e book de vendas</li><li>Canal direto com a equipe comercial</li><li>Evolução de obra e comunicados oficiais</li></ul><a class="mais" href="canal-comercial.html">Conhecer o Canal Comercial</a></article><article id="gerente-de-vendas"><div><h3>Gerente de Vendas</h3><p>Para gestores comerciais e diretoria</p></div><ul><li>Funil de vendas completo</li><li>Cronograma de visitas às imobiliárias, com histórico</li><li>Alerta de imobiliária com visita única</li><li>Parcerias há mais de 30 dias sem contato</li><li>Ranking de vendas por imobiliária e corretor</li><li>Apresentações atualizadas para uso em campo</li></ul><a class="mais" href="gerente-de-vendas.html">Conhecer o Gerente de Vendas</a></article><article id="cx-pos-venda"><div><h3>CX &amp; Pós-Venda</h3><p>Para a equipe interna de atendimento</p></div><ul><li>Histórico de comunicação por cliente e unidade</li><li>Chamados pós-obra com SLA, triagem e rastreabilidade</li><li>Modificação de planta: viabilidade, orçamento e aprovação</li><li>Agenda de visitas técnicas e vistoria de entrega</li><li>Atualização de obra publicada com fotos</li></ul><a class="mais" href="cx-pos-venda.html">Conhecer o CX &amp; Pós-Venda</a></article><article id="portal-do-cliente"><div><h3>Portal do Cliente</h3><p>Para o proprietário final</p></div><ul><li>Todos os imóveis comprados em um só lugar</li><li>Planta, contrato assinado e manual do proprietário</li><li>Garantias vigentes, com prazo e escopo</li><li>Chamados com status e histórico</li><li>Segunda via de boleto</li><li>Evolução de obra com fotos e percentual</li></ul><a class="mais" href="portal-do-cliente.html">Conhecer o Portal do Cliente</a></article><article id="engenharia"><div><h3>Engenharia</h3><p>Para engenharia, obra e planejamento</p></div><ul><li>Diário de obra com atividades, equipe e condições de campo</li><li>Andamento por etapa construtiva</li><li>Cronograma previsto e realizado, com alerta de desvio</li><li>Débitos técnicos acompanhados até a resolução</li><li>Galeria de fotos por período</li><li>Resumo do andamento publicado no Portal do Cliente</li></ul><a class="mais" href="engenharia.html">Conhecer a Engenharia</a></article></div>
   </div>
 </section>
 
@@ -304,13 +124,15 @@ form{grid-template-columns:minmax(0,1fr)}
     <form id="demo">
       <h3>Agendar demonstração</h3>
       <div><label for="nome">Nome</label><input id="nome" name="nome" required maxlength="120" autocomplete="name"></div>
+      <div><label for="whatsapp">WhatsApp com DDD</label><input id="whatsapp" name="whatsapp" required type="tel" inputmode="tel" minlength="10" maxlength="20" pattern="[0-9+\(\) .\-]{10,20}" title="Informe o DDD e o número" autocomplete="tel-national"></div>
       <div><label for="empresa">Empresa</label><input id="empresa" name="empresa" required maxlength="120" autocomplete="organization"></div>
-      <div><label for="cidade">Cidade</label><input id="cidade" name="cidade" required maxlength="120" autocomplete="address-level2"></div>
       <div><label for="cargo">Cargo</label><input id="cargo" name="cargo" required maxlength="120" autocomplete="organization-title"></div>
+      <div class="t2"><label for="cidade">Cidade</label><input id="cidade" name="cidade" required maxlength="120" autocomplete="address-level2"></div>
+      <div class="mel" aria-hidden="true"><label for="site">Não preencha</label><input id="site" name="site" tabindex="-1" autocomplete="off"></div>
       <div class="t2"><label for="assunto">O que você quer resolver primeiro?</label><select id="assunto" name="assunto" required><option>Reservas e tabela para imobiliárias</option><option>Visitas e ranking de vendas</option><option>Chamados de pós-obra</option><option>Informação para o cliente</option><option>Diário e andamento da obra</option></select></div>
       <div class="acoes"><button class="bt" type="submit" value="whatsapp">Agendar pelo WhatsApp</button><button class="bt v" type="submit" value="email">Agendar por e-mail</button></div>
       <p id="aviso" class="t2" role="status"></p>
-      <p class="t2">Usamos seus dados só para responder a este pedido. Leia a <a href="politica-de-privacidade.html">política de privacidade</a>.</p>
+      <p class="t2">Ao enviar, guardamos seu pedido para responder a você. Leia a <a href="politica-de-privacidade.html">política de privacidade</a>.</p>
     </form>
   </div>
 </section>
@@ -319,7 +141,7 @@ form{grid-template-columns:minmax(0,1fr)}
 <footer>
   <div class="c">
     <div><img src="img/logo.svg" width="196" height="30" alt="Operantis"><p>Sistema para incorporadoras e construtoras.</p></div>
-    <div><h2>Módulos</h2><ul><li><a href="#canal-comercial">Canal Comercial</a></li><li><a href="#gerente-de-vendas">Gerente de Vendas</a></li><li><a href="#cx-pos-venda">CX &amp; Pós-Venda</a></li><li><a href="#portal-do-cliente">Portal do Cliente</a></li><li><a href="#engenharia">Engenharia</a></li></ul></div>
+    <div><h2>Módulos</h2><ul><li><a href="canal-comercial.html">Canal Comercial</a></li><li><a href="gerente-de-vendas.html">Gerente de Vendas</a></li><li><a href="cx-pos-venda.html">CX &amp; Pós-Venda</a></li><li><a href="portal-do-cliente.html">Portal do Cliente</a></li><li><a href="engenharia.html">Engenharia</a></li></ul></div>
     <div><h2>Empresa</h2><ul><li><a href="#implantacao">Implantação</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="politica-de-privacidade.html">Política de privacidade</a></li></ul></div>
     <div><h2>Contato</h2><ul><li><a href="mailto:contato@operantis.com.br">contato@operantis.com.br</a></li><li><a href="tel:+5547988041975">(47) 98804-1975</a></li><li><a href="https://www.instagram.com/operantisbr/" target="_blank" rel="noopener noreferrer">Instagram @operantisbr</a></li></ul></div>
     <p class="fim">© 2026 Operantis. Todos os direitos reservados.</p>
@@ -328,45 +150,6 @@ form{grid-template-columns:minmax(0,1fr)}
 
 <a id="zap" class="bt" href="https://wa.me/5547988041975?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20Operantis." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
 
-<script>
-{
-  const el = id => document.getElementById(id);
-  const menu = el('menu'), abrir = el('abrir');
-  const mostrar = sim => {
-    menu.classList.toggle('aberto', sim);
-    abrir.setAttribute('aria-expanded', sim);
-    abrir.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu');
-  };
-  abrir.addEventListener('click', () => mostrar(!menu.classList.contains('aberto')));
-  menu.addEventListener('click', e => { if (e.target.closest('a')) mostrar(false); });
-  addEventListener('keydown', e => { if (e.key === 'Escape') mostrar(false); });
-
-  // o botão fixo some enquanto o contato está na tela, para não cobrir os campos
-  if ('IntersectionObserver' in window) {
-    const obs = new IntersectionObserver(v => el('zap').classList.toggle('some', v[v.length - 1].isIntersecting));
-    obs.observe(el('contato'));
-  }
-
-  // o site não tem servidor: o pedido segue pelo WhatsApp ou pelo e-mail de quem preenche
-  el('demo').addEventListener('submit', e => {
-    e.preventDefault();
-    const d = new FormData(e.target), v = k => String(d.get(k) || '').trim();
-    const texto = ['Olá! Quero agendar uma demonstração da Operantis.', '', 'Nome: ' + v('nome'), 'Empresa: ' + v('empresa'), 'Cidade: ' + v('cidade'), 'Cargo: ' + v('cargo'), 'O que quero resolver primeiro: ' + v('assunto')].join('\n');
-    const email = e.submitter && e.submitter.value === 'email';
-    const link = document.createElement('a');
-    if (email) {
-      link.href = 'mailto:contato@operantis.com.br?subject=' + encodeURIComponent('Demonstração: ' + v('empresa')) + '&body=' + encodeURIComponent(texto.replace(/\n/g, '\r\n'));
-      link.textContent = 'Abrir o e-mail';
-      location.href = link.href;
-    } else {
-      link.href = 'https://wa.me/5547988041975?text=' + encodeURIComponent(texto);
-      link.target = '_blank'; link.rel = 'noopener noreferrer';
-      link.textContent = 'Abrir o WhatsApp';
-      window.open(link.href, '_blank', 'noopener');
-    }
-    el('aviso').replaceChildren('Falta um passo: envie a mensagem que preparamos. Se ela não abriu, use este link: ', link, '.');
-  });
-}
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>
